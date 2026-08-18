@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+*.swo
+coverage/
+.nyc_output/
+*.tsbuildinfo

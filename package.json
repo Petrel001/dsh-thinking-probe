@@ -1,0 +1,53 @@
+{
+  "name": "@petrel001/dsh-thinking-probe",
+  "version": "0.3.0",
+  "description": "DSH 自定义提供商思考强度探测插件。在设置页对自定义 LLM 网关做能力探测，判断是否支持 reasoning_effort / thinking 对象 / developer 角色，并一键写入档位配置。",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "llm",
+    "reasoning",
+    "thinking",
+    "probe",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/run-probe.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/petrel001/dsh-thinking-probe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/petrel001/dsh-thinking-probe/issues"
+  },
+  "homepage": "https://github.com/petrel001/dsh-thinking-probe#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  }
+}
